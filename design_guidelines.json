@@ -1,0 +1,137 @@
+{
+  "project_name": "Deepak Photoshop",
+  "design_philosophy": {
+    "persona": "E1: The Anti-AI Designer",
+    "core_concept": "Cinematic Nostalgia",
+    "aesthetic_modes": {
+      "light": {
+        "name": "Romantic Maximalism",
+        "vibe": "Dreamy, Soft, Layered, Emotional",
+        "background": "#FDFCF8",
+        "text": "#2D2424",
+        "accent": "#D4A5A5"
+      },
+      "dark": {
+        "name": "Modern Cinematic",
+        "vibe": "High-Contrast, Grainy, Sharp, Dramatic",
+        "background": "#0A0A0A",
+        "text": "#E5E5E5",
+        "accent": "#C0A062"
+      }
+    }
+  },
+  "typography": {
+    "headings": {
+      "family": "Cormorant Garamond, serif",
+      "weights": ["400", "500", "600", "700"],
+      "usage": "All section titles, hero text. Use Italics for emphasis words.",
+      "tailwind_class": "font-serif tracking-tight"
+    },
+    "body": {
+      "family": "Manrope, sans-serif",
+      "weights": ["300", "400", "500"],
+      "usage": "Paragraphs, UI elements, navigation.",
+      "tailwind_class": "font-sans tracking-wide"
+    },
+    "labels": {
+      "family": "Syne, sans-serif",
+      "weights": ["700"],
+      "usage": "Small tags, buttons, overlines.",
+      "tailwind_class": "font-display uppercase tracking-widest text-xs"
+    }
+  },
+  "colors": {
+    "light_theme": {
+      "background": "#FDFCF8",
+      "foreground": "#2D2424",
+      "primary": "#D4A5A5",
+      "secondary": "#E6D5D5",
+      "accent": "#B08968",
+      "muted": "#F2F0E9",
+      "border": "#E6E2D6"
+    },
+    "dark_theme": {
+      "background": "#050505",
+      "foreground": "#E5E5E5",
+      "primary": "#C0A062",
+      "secondary": "#333333",
+      "accent": "#8A8A8A",
+      "muted": "#1A1A1A",
+      "border": "#262626"
+    }
+  },
+  "layout_strategies": {
+    "grid_system": "The Tetris Grid (Mode A)",
+    "spacing": "Generous. Use p-24, p-32 for section padding.",
+    "container": "max-w-7xl mx-auto px-6",
+    "alignment": "Asymmetrical. Avoid perfect centering. Offset text from images."
+  },
+  "components": {
+    "hero": {
+      "type": "Video Background with Parallax",
+      "video_url": "https://assets.mixkit.co/videos/preview/mixkit-wedding-couple-walking-on-beach-sunset-4066-large.mp4",
+      "fallback_image": "https://images.unsplash.com/photo-1718421280278-4402ea0c00eb?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "overlay": "bg-black/30 (Dark) or bg-white/10 (Light)",
+      "interaction": "Scroll-triggered text reveal (Staggered)"
+    },
+    "navigation": {
+      "style": "Floating Glassmorphism",
+      "classes": "fixed top-6 left-1/2 -translate-x-1/2 z-50 rounded-full border border-white/10 bg-white/10 backdrop-blur-md px-8 py-4 shadow-lg"
+    },
+    "buttons": {
+      "primary": "rounded-full px-8 py-3 bg-foreground text-background hover:scale-105 transition-transform duration-300 font-medium",
+      "secondary": "rounded-full px-8 py-3 border border-foreground/20 hover:bg-foreground/5 transition-colors duration-300"
+    },
+    "cards": {
+      "style": "Minimalist with large imagery. No visible borders in Light mode (shadow only). Thin 1px borders in Dark mode.",
+      "hover": "Scale image 1.05, darken overlay, reveal text."
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_fallback": "https://images.unsplash.com/photo-1718421280278-4402ea0c00eb?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "portfolio_1": "https://images.unsplash.com/photo-1589144044802-567f743dd649?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "portfolio_2": "https://images.unsplash.com/photo-1762708594060-44b067ddfa2f?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "portfolio_3": "https://images.unsplash.com/photo-1732382381262-d422bf31e144?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "portfolio_4": "https://images.unsplash.com/photo-1747885592890-e68410d519f0?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "about_photographer": "https://images.unsplash.com/photo-1745847768366-d44dcef9ef35?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "service_prewedding": "https://images.unsplash.com/photo-1575401474138-1669ed9ba5f9?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "service_wedding": "https://images.unsplash.com/photo-1694436247586-eb2c7c4e3b80?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "service_postwedding": "https://images.unsplash.com/photo-1747885592890-e68410d519f0?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "icons": "Lucide-react (Thin stroke width: 1.5px)"
+  },
+  "motion": {
+    "library": "Framer Motion",
+    "scroll": "Lenis (Smooth Scroll) - MANDATORY",
+    "transitions": {
+      "default": { "duration": 0.6, "ease": [0.22, 1, 0.36, 1] },
+      "slow": { "duration": 1.2, "ease": [0.22, 1, 0.36, 1] }
+    },
+    "animations": {
+      "fade_up": {
+        "initial": { "opacity": 0, "y": 40 },
+        "whileInView": { "opacity": 1, "y": 0 },
+        "viewport": { "once": true }
+      },
+      "parallax": "Use useScroll and useTransform for y-axis movement on images."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add '@fontsource/cormorant-garamond', '@fontsource/manrope', and '@fontsource/syne' to package.json.",
+    "2. SETUP THEME: Configure 'next-themes' provider in index.js/App.js to handle 'class' based dark mode.",
+    "3. TAILWIND CONFIG: Update tailwind.config.js with the specific colors defined in 'colors' section. Extend font families.",
+    "4. SMOOTH SCROLL: Install '@studio-freight/react-lenis' and wrap the application in <ReactLenis root>.",
+    "5. HERO SECTION: Implement the video background. Ensure it is muted, plays inline, and loops. Use the fallback image if video fails to load.",
+    "6. PORTFOLIO: Build the 'Tetris Grid' using CSS Grid. Make it filterable using Framer Motion's AnimatePresence.",
+    "7. FORMS: Use Shadcn 'Form', 'Input', 'Textarea' components but style them with 'border-b border-foreground/20 rounded-none bg-transparent' for a minimal look.",
+    "8. TESTIMONIALS: Use 'embla-carousel-react' for the carousel. Style it minimally.",
+    "9. ACCESSIBILITY: Ensure all text meets contrast ratios. Use 'aria-label' on icon buttons."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds. Use solid colors or subtle noise textures.",
+    "Avoid 'Inter' font. Use the specified fonts.",
+    "Ensure all interactive elements have hover states (opacity change or scale).",
+    "Use 'data-testid' for all interactive elements."
+  ]
+}
