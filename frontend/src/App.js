@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion';
-import { ReactLenis } from '@studio-freight/react-lenis';
+import Lenis from 'lenis';
 import { ThemeProvider, useTheme } from 'next-themes';
 import { Moon, Sun, Menu, X, Camera, Heart, Sparkles, Mail, Phone, Calendar, Instagram, Facebook, Twitter, ChevronLeft, ChevronRight } from 'lucide-react';
 import useEmblaCarousel from 'embla-carousel-react';
